@@ -1,0 +1,30 @@
+# Ambientes virtuais e dependências
+venv/
+env/
+.env
+
+# Credenciais e chaves
+*.json
+coleta-pedidos-gsheets-*.json
+!package.json
+
+# Logs
+*.log
+automacao.log
+
+# Python cache e artefatos
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE e editores
+.vscode/
+.idea/
+*.swp
+tempCodeRunnerFile.py
+
+# Pastas de dados dinâmicos do script
+processados/

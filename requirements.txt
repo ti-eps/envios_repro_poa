@@ -1,0 +1,3 @@
+pyodbc
+gspread
+python-dotenv
